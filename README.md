@@ -3,7 +3,7 @@
 
 Email Me 👉 ✉️ **gabhay.edu0015@gmail..com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** https://github.com/thisizabhxy/AapadaOpsEnter your project info here
+- 🔭 **I’m currently working on:** https://github.com/thisizabhxy/AapadaOps
 - 🌱 **I’m currently learning:** DSA
 - 🤔 **I’m looking for help with:** https://github.com/thisizabhxy/AapadaOps
 - 💬 **Ask me about:** C++ , JAVA
