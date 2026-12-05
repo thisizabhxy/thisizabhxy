@@ -1,13 +1,13 @@
 # 💫 Hi 👋, I'm Abhay Kumar Gupta  !!
 **B.TECH  Student  ||  Aspiring Software Develope ||  Interested in AI & Web Development**
 
-Email Me 👉 ✉️ **gabhay.edu0015@gmail..com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **gabhay.edu015@gmail..com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** https://github.com/thisizabhxy/AapadaOps
 - 🌱 **I’m currently learning:** DSA
 - 🤔 **I’m looking for help with:** https://github.com/thisizabhxy/AapadaOps
 - 💬 **Ask me about:** C++ , JAVA
-- 📫 **How to reach me:** gabhay.edu0015@gmail.com
+- 📫 **How to reach me:** gabhay.edu015@gmail.com
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
 # 💻 Tech Stack:
